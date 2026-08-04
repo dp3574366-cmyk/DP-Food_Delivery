@@ -1,0 +1,235 @@
+/* ==================================
+   DP Food Delivery - Checkout Page
+================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* Navbar */
+
+header{
+    background:#ff5722;
+    padding:15px 8%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h2{
+    color:#fff;
+    font-size:28px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#ffe082;
+}
+
+/* Banner */
+
+.checkout-banner{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.checkout-banner h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.checkout-banner p{
+    font-size:18px;
+}
+
+/* Main Layout */
+
+.checkout-container{
+    width:90%;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+/* Form */
+
+.checkout-form{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.checkout-form h2{
+    margin-bottom:20px;
+}
+
+.checkout-form input,
+.checkout-form textarea{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+}
+
+.checkout-form textarea{
+    resize:none;
+}
+
+.row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.checkout-form h3{
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+.checkout-form label{
+    display:block;
+    margin:10px 0;
+    font-size:16px;
+}
+
+.checkout-form input[type="radio"]{
+    width:auto;
+    margin-right:10px;
+}
+
+.checkout-form button{
+    width:100%;
+    padding:15px;
+    margin-top:20px;
+    border:none;
+    background:#ff5722;
+    color:#fff;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.checkout-form button:hover{
+    background:#e64a19;
+}
+
+/* Order Summary */
+
+.order-summary{
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    height:fit-content;
+}
+
+.order-summary h2{
+    margin-bottom:15px;
+}
+
+.summary-row{
+    display:flex;
+    justify-content:space-between;
+    margin:15px 0;
+    font-size:17px;
+}
+
+.total{
+    color:#ff5722;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* Order Items */
+
+.order-item{
+    display:flex;
+    justify-content:space-between;
+    margin:12px 0;
+    padding-bottom:10px;
+    border-bottom:1px solid #eee;
+}
+
+.order-item span{
+    font-size:15px;
+}
+
+/* Footer */
+
+footer{
+    margin-top:50px;
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.checkout-container{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:600px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.checkout-banner h1{
+    font-size:30px;
+}
+
+.row{
+    grid-template-columns:1fr;
+}
+
+}

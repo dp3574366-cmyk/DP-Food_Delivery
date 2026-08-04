@@ -1,0 +1,217 @@
+/* ===================================
+   DP Food Delivery - Success Page
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* Container */
+
+.success-container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/* Card */
+
+.success-card{
+    width:450px;
+    max-width:100%;
+    background:#fff;
+    border-radius:15px;
+    padding:40px 30px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Success Icon */
+
+.checkmark{
+    width:100px;
+    height:100px;
+    margin:0 auto 25px;
+    background:#4CAF50;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:55px;
+    font-weight:bold;
+    animation:pop .6s ease;
+}
+
+@keyframes pop{
+
+0%{
+transform:scale(0);
+}
+
+70%{
+transform:scale(1.2);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/* Heading */
+
+.success-card h1{
+    color:#4CAF50;
+    margin-bottom:15px;
+    font-size:32px;
+}
+
+.success-card p{
+    color:#555;
+    font-size:16px;
+    margin-bottom:20px;
+}
+
+/* Order Box */
+
+.order-box,
+.delivery-box{
+
+    background:#f8f8f8;
+
+    border-radius:10px;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+}
+
+.order-box h3,
+.delivery-box h3{
+
+    color:#333;
+
+    margin-bottom:8px;
+
+}
+
+#orderId{
+
+    color:#ff5722;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+.delivery-box h2{
+
+    color:#4CAF50;
+
+    margin-top:8px;
+
+}
+
+.message{
+
+    margin:20px 0;
+
+    line-height:1.6;
+
+}
+
+/* Buttons */
+
+.button-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.button-group button{
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+    background:#ff5722;
+
+    color:#fff;
+
+}
+
+.button-group button:hover{
+
+    background:#e64a19;
+
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+.success-card{
+
+    padding:25px 20px;
+
+}
+
+.success-card h1{
+
+    font-size:26px;
+
+}
+
+.checkmark{
+
+    width:80px;
+
+    height:80px;
+
+    font-size:45px;
+
+}
+
+.button-group{
+
+    flex-direction:column;
+
+}
+
+.button-group button{
+
+    width:100%;
+
+}
+
+}

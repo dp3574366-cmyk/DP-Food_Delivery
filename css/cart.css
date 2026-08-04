@@ -1,0 +1,272 @@
+/* ===================================
+   DP Food Delivery - Cart Page
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* Navbar */
+
+header{
+    background:#ff5722;
+    padding:15px 8%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h2{
+    color:#fff;
+    font-size:28px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#ffe082;
+}
+
+/* Banner */
+
+.cart-banner{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.cart-banner h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.cart-banner p{
+    font-size:18px;
+}
+
+/* Cart Layout */
+
+.cart-section{
+    width:90%;
+    margin:40px auto;
+}
+
+.cart-container{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+/* Cart Items */
+
+.cart-items{
+    background:#fff;
+    border-radius:10px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.cart-items h2{
+    margin-bottom:20px;
+}
+
+/* Cart Card */
+
+.cart-card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-bottom:1px solid #ddd;
+    padding:15px 0;
+}
+
+.cart-card img{
+    width:100px;
+    height:100px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.cart-info{
+    flex:1;
+    margin-left:20px;
+}
+
+.cart-info h3{
+    margin-bottom:8px;
+    color:#333;
+}
+
+.cart-info p{
+    color:#666;
+    font-size:15px;
+}
+
+/* Quantity */
+
+.quantity{
+    display:flex;
+    align-items:center;
+    margin-top:10px;
+}
+
+.quantity button{
+    width:35px;
+    height:35px;
+    border:none;
+    background:#ff5722;
+    color:#fff;
+    cursor:pointer;
+    border-radius:5px;
+    font-size:18px;
+}
+
+.quantity span{
+    margin:0 15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* Remove Button */
+
+.remove-btn{
+    background:#f44336;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.remove-btn:hover{
+    background:#d32f2f;
+}
+
+/* Summary */
+
+.cart-summary{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    height:fit-content;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.cart-summary h2{
+    margin-bottom:15px;
+}
+
+.summary-row{
+    display:flex;
+    justify-content:space-between;
+    margin:15px 0;
+    font-size:17px;
+}
+
+.total{
+    font-size:22px;
+    font-weight:bold;
+    color:#ff5722;
+}
+
+.cart-summary button{
+    width:100%;
+    padding:14px;
+    margin-top:20px;
+    border:none;
+    background:#ff5722;
+    color:#fff;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+.cart-summary button:hover{
+    background:#e64a19;
+}
+
+/* Empty Cart */
+
+.empty-cart{
+    text-align:center;
+    padding:50px;
+    color:#666;
+    font-size:22px;
+}
+
+/* Footer */
+
+footer{
+    margin-top:50px;
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.cart-container{
+    grid-template-columns:1fr;
+}
+
+.cart-card{
+    flex-direction:column;
+    text-align:center;
+}
+
+.cart-info{
+    margin:15px 0;
+}
+
+}
+
+@media(max-width:600px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.cart-banner h1{
+    font-size:30px;
+}
+
+}

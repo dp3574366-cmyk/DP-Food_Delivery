@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Food Delivery Admin Panel</h1>
+    <button onclick="logout()">Logout</button>
+</header>
+
+
+<section class="admin-container">
+
+    <h2>Add Food Item</h2>
+
+    <input type="text" id="foodName" placeholder="Food Name">
+
+    <input type="number" id="foodPrice" placeholder="Food Price">
+
+    <input type="text" id="foodImage" placeholder="Image URL">
+
+    <button onclick="addFood()">Add Food</button>
+
+
+    <h2>Food List</h2>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Image</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="foodTable">
+
+        </tbody>
+
+    </table>
+
+
+</section>
+
+<script type="module" src="js/admin.js"></script>
+
+</body>
+</html>

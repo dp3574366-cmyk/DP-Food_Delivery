@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | DP Food Delivery</title>
+
+    <link rel="stylesheet" href="css/checkout.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav>
+
+            <h2>🍔 DP Food Delivery</h2>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="restaurants.html">Restaurants</a></li>
+
+                <li><a href="cart.html">Cart</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Banner -->
+
+    <section class="checkout-banner">
+
+        <h1>Checkout</h1>
+
+        <p>Complete your delivery details</p>
+
+    </section>
+
+    <!-- Checkout -->
+
+    <section class="checkout-container">
+
+        <!-- Customer Details -->
+
+        <div class="checkout-form">
+
+            <h2>Delivery Details</h2>
+
+            <form id="checkoutForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name"
+                    required>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Mobile Number"
+                    required>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required>
+
+                <textarea
+                    id="address"
+                    placeholder="Complete Address"
+                    rows="4"
+                    required></textarea>
+
+                <div class="row">
+
+                    <input
+                        type="text"
+                        id="city"
+                        placeholder="City"
+                        required>
+
+                    <input
+                        type="text"
+                        id="pincode"
+                        placeholder="Pincode"
+                        required>
+
+                </div>
+
+                <h3>Payment Method</h3>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="Cash on Delivery"
+                        checked>
+
+                    Cash on Delivery
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="UPI">
+
+                    UPI
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="Credit / Debit Card">
+
+                    Credit / Debit Card
+                </label>
+
+                <button type="submit">
+
+                    Place Order
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Order Summary -->
+
+        <div class="order-summary">
+
+            <h2>Order Summary</h2>
+
+            <hr>
+
+            <div id="orderItems">
+
+                <!-- Items from checkout.js -->
+
+            </div>
+
+            <hr>
+
+            <div class="summary-row">
+
+                <span>Subtotal</span>
+
+                <span id="subtotal">₹0</span>
+
+            </div>
+
+            <div class="summary-row">
+
+                <span>Delivery Charge</span>
+
+                <span>₹40</span>
+
+            </div>
+
+            <div class="summary-row">
+
+                <span>GST (5%)</span>
+
+                <span id="gst">₹0</span>
+
+            </div>
+
+            <hr>
+
+            <div class="summary-row total">
+
+                <span>Total</span>
+
+                <span id="grandTotal">₹0</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 DP Food Delivery | All Rights Reserved</p>
+
+    </footer>
+
+    <script type="module" src="js/checkout.js"></script>
+
+</body>
+
+</html>

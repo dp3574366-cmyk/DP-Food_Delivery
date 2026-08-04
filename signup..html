@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup | DP Food Delivery</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/6c8b7d3f6c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="login-box">
+
+        <h1>🍔 DP Food Delivery</h1>
+
+        <h2>Create Account</h2>
+
+        <p>Signup to start ordering delicious food.</p>
+
+        <form id="signupForm">
+
+            <div class="input-box">
+                <i class="fa-solid fa-user"></i>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name"
+                    required
+                >
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-envelope"></i>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required
+                >
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-phone"></i>
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Mobile Number"
+                    maxlength="10"
+                    required
+                >
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Create Password"
+                    required
+                >
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm Password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="login-btn">
+                Create Account
+            </button>
+
+        </form>
+
+        <div class="divider">
+            <span>OR</span>
+        </div>
+
+        <button class="google-btn">
+            <i class="fa-brands fa-google"></i>
+            Signup with Google
+        </button>
+
+        <p class="signup-link">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+        <p>
+            <a href="index.html">← Back to Home</a>
+        </p>
+
+    </div>
+
+</div>
+
+<!-- Firebase Configuration -->
+<script type="module" src="js/firebase.js"></script>
+
+<!-- Authentication Logic -->
+<script type="module" src="js/auth.js"></script>
+
+</body>
+</html>
